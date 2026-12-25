@@ -1,49 +1,42 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Abhay Chaudhary — MCA Generative AI student at SRM Institute of Science and Technology" />
+<img src="./assets/banner.svg" width="100%" alt="Abhay Chaudhary — MCA Generative AI at SRM Institute of Science and Technology, Delhi-NCR Campus" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1200&amp;color=B77CFF&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Aspiring+AI+Engineer;Python+%7C+Machine+Learning+%7C+Generative+AI;Learn.+Build.+Innovate." alt="Aspiring AI Engineer | Python, Machine Learning, Generative AI" />
+<img src="./assets/profile-card.svg" width="100%" alt="Abhay Chaudhary — Learning to build practical AI solutions with Python, Java, Generative AI, NLP and Machine Learning" />
 
 </div>
 
-## ✦ About me
+<img src="./assets/ai-lab.svg" width="100%" alt="Animated tech sphere and cinematic 3D holographic AI brain" />
 
-<img src="./assets/profile-card.svg" width="100%" alt="Abhay Chaudhary | MCA Generative AI student | Aspiring AI Engineer" />
+<img src="./assets/holographic-gallery.svg" width="100%" alt="Cinematic holographic AI chip, Earth, quantum cube and robot head with animated starlight" />
 
-I'm an MCA Generative AI student at SRM IST, Delhi-NCR Campus. I enjoy building practical AI projects and developing my skills in Python, machine learning, NLP and data science.
+<img src="./assets/terminal-world.svg" width="100%" alt="Animated developer terminal and decorative world network" />
 
-## ✦ Tech stack
+### Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,git,github,vscode&amp;perline=8" alt="Python, Java, MySQL, HTML, CSS, Git, GitHub and VS Code" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,git,github,vscode&amp;perline=8" alt="Python, Java, MySQL, HTML, CSS, Git, GitHub, VS Code" />
 
-<br />
-
-![Jupyter](https://img.shields.io/badge/Jupyter-231635?style=for-the-badge&logo=jupyter&logoColor=F37626)
-![Pandas](https://img.shields.io/badge/Pandas-231635?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-231635?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-231635?style=for-the-badge&logo=scikitlearn&logoColor=F89939)
-![Streamlit](https://img.shields.io/badge/Streamlit-231635?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Jupyter](https://img.shields.io/badge/Jupyter-1d1032?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![Pandas](https://img.shields.io/badge/Pandas-1d1032?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-1d1032?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1d1032?style=for-the-badge&logo=scikitlearn&logoColor=F89939)
+![Streamlit](https://img.shields.io/badge/Streamlit-1d1032?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 
 </div>
 
-## ✦ Featured projects
-
-<img src="./assets/projects.svg" width="100%" alt="AI Resume Analyzer 2.0 and Advanced Portfolio" />
-
-| Project | Focus |
-| :--- | :--- |
-| AI Resume Analyzer 2.0 | Resume matching using TF-IDF and cosine similarity |
-| Advanced Portfolio | Personal developer portfolio and project showcase |
-
-<!-- Add links to the project names once you have uploaded the actual project repositories. -->
+<img src="./assets/projects.svg" width="100%" alt="Featured projects: AI Resume Analyzer 2.0, using TF-IDF and cosine similarity, and Advanced Portfolio, a personal developer portfolio." />
 
 [Explore my public repositories](https://github.com/chaudharyabhay516-png?tab=repositories)
 
-## ✦ GitHub analytics
+### Programming languages
 
-<img src="./assets/stats.svg" width="100%" alt="Public repositories, total stars, followers and following, updated by GitHub Actions" />
+<img src="./assets/languages.svg" width="100%" alt="Donut chart showing the language byte distribution of public original project repositories" />
+
+### GitHub analytics
+
+<img src="./assets/stats.svg" width="100%" alt="Public GitHub statistics updated by GitHub Actions" />
 
 <div align="center">
 
@@ -51,20 +44,29 @@ I'm an MCA Generative AI student at SRM IST, Delhi-NCR Campus. I enjoy building 
 
 </div>
 
-## ✦ Neural contributions
+<img src="./assets/activity.svg" width="100%" alt="Actual daily GitHub contributions over the last 30 calendar days" />
 
-<img src="./assets/snake.svg" width="100%" alt="Animated snake following my GitHub contribution calendar" />
+<img src="./assets/city.svg" width="100%" alt="3D-style city generated from actual contribution counts" />
 
-[View my contribution history](https://github.com/chaudharyabhay516-png)
+<img src="./assets/trophies.svg" width="100%" alt="Custom trophies showing achieved and pending GitHub milestones" />
 
-## ✦ Connect with me
+### Neural contributions
+
+<img src="./assets/snake.svg" width="100%" alt="Animated snake generated from my GitHub contribution calendar" />
+
+<img src="./assets/rover.svg" width="100%" alt="Original neon star rover animated on a GitHub contribution grid" />
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-chaudharyabhay516--png-231635?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chaudharyabhay516-png)
+<a href="https://github.com/chaudharyabhay516-png"><img src="./assets/link-github.svg" width="30%" alt="GitHub profile" /></a>
+<a href="https://github.com/chaudharyabhay516-png?tab=repositories"><img src="./assets/link-repos.svg" width="30%" alt="Public repositories" /></a>
+<a href="https://github.com/chaudharyabhay516-png?tab=overview"><img src="./assets/link-activity.svg" width="30%" alt="GitHub activity" /></a>
 
-<!-- Add your real LinkedIn, portfolio URL and public email here when ready. -->
+<img src="https://komarev.com/ghpvc/?username=chaudharyabhay516-png&amp;label=Profile%20views&amp;color=8B5CF6&amp;style=flat-square" alt="Profile view counter (external service)" />
 
-**Learn · Build · Innovate**
+<!-- Add verified LinkedIn or external portfolio URLs once supplied. -->
+
+
+<img src="./assets/heartbeat.svg" width="100%" alt="Decorative animated neon heartbeat with Learn, Build, Innovate tagline" />
 
 </div>
